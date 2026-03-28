@@ -1,7 +1,7 @@
 .PHONY: dev build test test-auth clean
 
 dev:
-	./mvnw spring-boot:run -Dspring-boot.run.profiles=dev
+	./mvnw -Djava.net.preferIPv4Stack=true spring-boot:run -Dspring-boot.run.profiles=dev
 
 build:
 	./mvnw package -DskipTests
