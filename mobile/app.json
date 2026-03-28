@@ -1,0 +1,18 @@
+{
+  "expo": {
+    "name": "The DL Gallery",
+    "slug": "dl-gallery",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "dlgallery",
+    "platforms": ["android", "web"],
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "android": {
+      "package": "com.dlgallery.app"
+    },
+    "plugins": ["expo-router"]
+  }
+}

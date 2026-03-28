@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mvn wrapper:wrapper -Dmaven=3.9.9)",
+      "Bash(./mvnw test:*)",
+      "Bash(grep -v \"^$\")",
+      "Bash(npm init:*)",
+      "Bash(npm install:*)",
+      "Bash(npx tsc:*)",
+      "Bash(./mvnw compile:*)",
+      "Bash(curl:*)",
+      "Bash(npx vite:*)",
+      "Bash(grep -r proxy node_modules/vite/dist/node/chunks/*.js)",
+      "Bash(npm ls:*)",
+      "Bash(node:*)"
+    ]
+  }
+}

@@ -1,0 +1,55 @@
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_DB: dlgallery
+      POSTGRES_USER: dlgallery
+      POSTGRES_PASSWORD: dev_password
+    volumes:
+      - pgdata_dev:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U dlgallery"]
+      interval: 5s
+      retries: 5
+
+  server:
+    build:
+      context: ../../server
+      dockerfile: Dockerfile
+      target: dev
+    environment:
+      SPRING_PROFILES_ACTIVE: dev
+      SPRING_DATASOURCE_URL: jdbc:postgresql://postgres:5432/dlgallery
+      SPRING_DATASOURCE_USERNAME: dlgallery
+      SPRING_DATASOURCE_PASSWORD: dev_password
+      JWT_SECRET: dev-secret-key-change-in-production-min-64-chars-long-xxxxxxxxxx
+      ADMIN_USERNAME: khairi
+      ADMIN_PASSWORD: admin123
+    ports:
+      - "8080:8080"
+      - "5005:5005"
+    volumes:
+      - ../../server/src:/app/src
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  web:
+    build:
+      context: ../../web
+      dockerfile: Dockerfile
+      target: dev
+    environment:
+      VITE_API_URL: http://localhost:8080
+    ports:
+      - "3000:3000"
+    volumes:
+      - ../../web/src:/app/src
+      - ../../web/public:/app/public
+    depends_on:
+      - server
+
+volumes:
+  pgdata_dev:

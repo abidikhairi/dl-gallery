@@ -1,0 +1,25 @@
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# Java
+server/target/
+*.class
+*.jar
+
+# Node
+node_modules/
+web/dist/
+mobile/.expo/
+
+# Environment
+.env
+*.env.local
+
+# Docker
+pgdata_*/
+
+# OS
+.DS_Store
+Thumbs.db

@@ -1,0 +1,36 @@
+{
+  "name": "mobile",
+  "version": "1.0.0",
+  "description": "",
+  "main": "expo-router/entry",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo run:android"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@expo/metro-runtime": "55.0.8-canary-20260328-2049187",
+    "axios": "^1.14.0",
+    "expo": "~54.0.0",
+    "expo-constants": "^55.0.10-canary-20260328-2049187",
+    "expo-font": "^55.0.5-canary-20260328-2049187",
+    "expo-linking": "^55.0.10-canary-20260328-2049187",
+    "expo-router": "^55.0.9-canary-20260328-2049187",
+    "expo-speech": "^55.0.10-canary-20260328-2049187",
+    "expo-status-bar": "^55.0.5-canary-20260328-2049187",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "react-native": "^0.83.4",
+    "react-native-safe-area-context": "~5.6.2",
+    "react-native-screens": "~4.23.0",
+    "react-native-web": "~0.21.0",
+    "zustand": "^5.0.12"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-native": "^0.72.8",
+    "typescript": "^5.9.3"
+  }
+}

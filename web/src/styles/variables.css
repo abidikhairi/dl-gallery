@@ -1,0 +1,57 @@
+:root {
+  /* === SURFACE — Warm Paper === */
+  --bg: #FAF8F4;
+  --surface: #F3F0EA;
+  --surface-alt: #EDE9E1;
+  --border: #D9D3C7;
+
+  /* === INK — Text === */
+  --ink: #1A1A1A;
+  --ink-secondary: #555555;
+  --muted: #999999;
+
+  /* === ACCENT — Deep Red === */
+  --accent: #8B2E2E;
+  --accent-light: #EDE0E0;
+
+  /* === STATUS === */
+  --success: #2B751D;
+  --success-light: #E9F1E8;
+  --warning: #D97A07;
+  --warning-light: #FBF1E6;
+  --danger: #A71E27;
+  --danger-light: #F6E8E9;
+
+  /* === ADMIN ACCENT — Navy === */
+  --admin-primary: #0D2E4D;
+  --admin-primary-light: #E6EAED;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', -apple-system, sans-serif;
+  background-color: var(--bg);
+  color: var(--ink);
+  font-size: 14px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: 'Lora', serif;
+  font-weight: 600;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
